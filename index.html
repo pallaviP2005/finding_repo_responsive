@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .main-cont{
+            width: 100%;
+            /* height: 100vh; */
+            background-color: rgb(237, 172, 237);
+            padding: 15px;
+        }
+        .imgs{
+            border-radius: 15px;
+        }
+        .cont{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            align-items: center;
+            color: darkmagenta;
+        }
+        .para{
+            text-align: justify;
+            padding: 10px;
+        }
+        .simi{
+            padding: 10px;
+            color: darkmagenta;
+        }
+        .my-btn{
+            padding: 10px;
+            border: none;
+            border-radius: 7px;
+            background-color: rebeccapurple;
+            color: white;
+            width: 100px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 15px;
+        }
+        .mores{
+            width: 100%;
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+        }
+        .one{
+            border-radius: 10px;
+        }
+        .two{
+            border-radius: 7px;
+        }
+        .three{
+            border-radius: 7px;
+        }
+
+         @media (min-width:768px) {
+           .imgs{
+            width: 100%;
+            height: 400px;
+           }
+
+           .cont{
+            font-size:35px ;
+           }
+           .para{
+            font-size:25px;
+           }
+           .simi{
+            font-size:35px ;
+           }
+           .one{
+            width: 225px;
+            height: 250px;
+           }
+           .two{
+            width: 225px;
+            height: 250px;
+           }
+            .three{
+            width: 225px;
+            height: 250px;
+           }
+        }
+
+        @media (min-width:1024px) {
+            
+           .imgs{
+            width: 100%;
+            height: 400px;
+           }
+
+           .cont{
+            font-size:35px ;
+           }
+           .para{
+            font-size:25px;
+           }
+           .simi{
+            font-size:35px ;
+           }
+           .one{
+            width: 300px;
+            height: 250px;
+           }
+           .two{
+            width: 300px;
+            height: 250px;
+           }
+            .three{
+            width: 300px;
+            height: 250px;
+           }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-cont">
+
+        <div>
+            <img class="imgs" src="image/view-animated-cartoon-3d-fish_23-2150985186.jpg" width="100%" height="220px">
+        </div>
+        <div class="cont"> 
+            <h2>Finding Memo</h2>
+
+            <button class="my-btn"> Watch Now </button>
+        </div>
+
+        <div class="para">
+
+            <p>Finding Nemo is a 2003 animated film that focuses on the 
+               story of Coward clown-fish Marlin, along with a regal 
+               tang called Dory, looking for his lost son Nemo and 
+               finally finding his son by overcoming all difficulties 
+               and taking risks bravely. The film has been well received 
+               and won the Academy Award for Best Animated Feature.
+            </p>
+
+        </div>
+
+        <div class="simi">
+            <h2>
+                Similar Movies
+            </h2>
+        </div>
+
+        <div class="mores">
+
+            <div>
+                <img class="one" src="image/p_findingdory_19754_4d6d2025.jpeg" width="100px" height="150px" >
+            </div>
+
+            <div>
+                <img  class="two" src="image/3tcgri4yfe8d1.jpeg" width="100px" height="150px">
+            </div>
+
+            <div>
+                <img class="three" src="image/p_ratatouille_19736_0814231f.jpeg" width="100px" height="150px" >
+            </div>
+
+        </div>
+        
+
+    </div>
+</body>
+</html>
